@@ -155,7 +155,7 @@ RELEASE_GROUPS=(
 )
 ```
 
-Now in your remux instance, movies with the `lossless-webdl` tag can safely be cleaned up — you already have a lossless audio version in a smaller file. Automate this with [Maintainerr](https://github.com/jorenn92/Maintainerr): create a rule that targets movies with this tag and adds them to a cleanup collection.
+Now in your remux instance, movies with the `lossless-webdl` tag can safely be cleaned up — you already have a lossless audio version in a smaller file. Automate this with [Maintainerr](https://github.com/Maintainerr/Maintainerr): create a rule that targets movies with this tag and adds them to a cleanup collection.
 
 The savings add up quickly. If you have 100 remuxes that also exist as premium WEB-DLs, that's potentially 3-6 TB of storage freed — without losing audio quality.
 
