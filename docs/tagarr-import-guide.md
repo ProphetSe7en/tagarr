@@ -203,7 +203,7 @@ SECONDARY_RADARR_API_KEY="..."
 SECONDARY_RADARR_NAME="Radarr Remux"
 ```
 
-This happens on every import, so your remux instance always has up-to-date tags showing which movies have a lossless WEB-DL equivalent. Automate the cleanup with [Maintainerr](https://github.com/jorenn92/Maintainerr) — you keep the smaller file with identical audio quality.
+This happens on every import, so your remux instance always has up-to-date tags showing which movies have a lossless WEB-DL equivalent. Automate the cleanup with [Maintainerr](https://github.com/Maintainerr/Maintainerr) — you keep the smaller file with identical audio quality.
 
 #### Discovery — catch new groups as they arrive
 
